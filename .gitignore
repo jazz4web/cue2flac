@@ -3,3 +3,7 @@ __pycache__
 *.cue
 *.jpg
 *.flac
+*.mp3
+*.m4a
+*.opus
+*.ogg

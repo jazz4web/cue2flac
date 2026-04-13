@@ -1,37 +1,35 @@
-***flacpack*** is a simple tool packing cuesheet and cover front image
+***cue2flac*** is a simple tool packing cuesheet and cover front image
 inside the FLAC file.
 
-***flacpack*** works fine on current Debian sid and requires following
+***cue2flac*** works fine on current Debian sid and requires following
 packages:
 
 * python3-mutagen;
 * python3-chardet.
 
-***flacpack*** can pack cuesheet inside the FLAC file:
+***cue2flac*** can pack cuesheet inside the FLAC file:
 
 ```
-flacpack sample.flac
+cue2flac sample.flac
 ```
 
 Packing cover front image is optional, only JPEG image:
 
 ```
-flacpack -p folder.jpg sample.flac
+cue2flac -p folder.jpg sample.flac
 ```
 
-***flacpack*** can extract cuesheet from FLAC as well if there is one in
+***cue2flac*** can extract cuesheet from FLAC as well if there is one in
 metadata and there is only FLAC file inside the parent directory:
 
 ```
-flacpack sample.flac
+cue2flac sample.flac
 ```
 
-More information is available on my [web-site](https://avm4.ru/jMkKiHGC) or
-in terminal with the key --help.
+More information is available in terminal with the key --help.
 
 ```
-flacpack --help
+cue2flac --help
 ```
 
-***flacpack*** is free, you can use it in accordance with GNU GPLv3. Be aware,
-some [donation](https://yoomoney.ru/to/410015590807463) would be excellent.
+***cue2flac*** is free, you can use it in accordance with GNU GPLv3. And feel free to make it better if you want.
