@@ -85,8 +85,10 @@ def export_metadata(store):
         store['flac'].add_picture(p)
     store['flac']['artist'] = store['performer']
     store['flac']['album'] = store['album']
-    store['flac']['genre'] = store['genre']
-    store['flac']['date'] = store['date']
+    if store['genre']:
+        store['flac']['genre'] = store['genre']
+    if store['date']:
+        store['flac']['date'] = store['date']
     store['flac']['tracks'] = store['tracks']
     store['flac']['disc id'] = store['disc id']
     store['flac']['comment'] = store['comment']

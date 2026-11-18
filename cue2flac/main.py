@@ -25,7 +25,7 @@ def parse_args(version):
     args.add_argument(
         '-p', action='store', dest='pic', help='add a cover front picture')
     args.add_argument(
-        'filename', action='store', help='the target file name')
+        'filename', action='store', help='the target FLAC file name')
     return args.parse_args()
 
 
